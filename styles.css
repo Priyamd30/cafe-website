@@ -1,7 +1,5 @@
 /* Plan: tiled-counter cafe; menu board layout; one bold element is the cup seen from above */
-:root{--bg:#f3f6f1;--ink:#12302b;--tile:#14584c;--butter:#f2c94c;--line:#c5d3cb;--on-tile:#f6f8ee;--d:'Young Serif',Georgia,serif;--b:'Figtree',system-ui,sans-serif;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1e1b;--ink:#e8efe6;--tile:#17493f;--line:#2c4a43;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0e1e1b;--ink:#e8efe6;--tile:#17493f;--line:#2c4a43;color-scheme:dark}
+:root{--bg:#0e1e1b;--ink:#e8efe6;--tile:#17493f;--butter:#f2c94c;--line:#2c4a43;--on-tile:#f6f8ee;--d:'Young Serif',Georgia,serif;--b:'Figtree',system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:17px/1.6 var(--b)}
 h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.1;text-wrap:balance}
