@@ -1,6 +1,6 @@
 # cafe-website
 
-One-page site for Wren & Willow Cafe. Plain HTML and CSS, no build step.
+One-page site for The Kopi Cat Café. Plain HTML and CSS, no build step.
 
 ## Files
 - `index.html` page markup
@@ -16,4 +16,4 @@ One-page site for Wren & Willow Cafe. Plain HTML and CSS, no build step.
 `npx serve .` or open `index.html` in a browser.
 
 ## Before launch
-Replace the sample name, menu, prices, hours and the `[Street address]` placeholder in `index.html`.
+The name, menu, prices, hours, address and email are sample content. Replace them in `index.html`.
