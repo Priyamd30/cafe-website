@@ -2,49 +2,98 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Kopi Cat Café</title>
-<meta name="description" content="The Kopi Cat Café: coffee brewed to order, thick toast and a table you can keep a while.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fig &amp; Fern | Plant-filled neighbourhood cafe</title>
+<meta name="description" content="Fig &amp; Fern is a plant-filled neighbourhood cafe with good coffee, fresh bakes and a weekday early bird breakfast deal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<nav class="wrap"><b>The Kopi Cat</b><div><a href="#menu">Menu</a><a href="#visit">Visit</a></div></nav>
-<header class="hero"><div class="wrap"><div>
-<h1>Stay for the second cup.</h1>
-<p>A neighbourhood café for slow mornings, with coffee brewed to order, toast on thick bread and a table you can keep a while.</p>
-<a class="btn" href="#menu">See the menu</a>
-<p class="note">Sample site: the name, menu, prices, hours and address are placeholders.</p>
-</div><div class="cup" aria-hidden="true"><i></i></div></div></header>
-<main>
-<section id="menu" class="wrap"><h2>Menu</h2><div class="cols">
-<div><h3>Coffee</h3><ul>
-<li><span>Espresso</span><span>S$4.00</span></li>
-<li><span>Flat white</span><span>S$6.00</span></li>
-<li><span>Filter<small>Single origin, changes weekly</small></span><span>S$7.00</span></li>
-<li><span>Iced latte</span><span>S$7.00</span></li></ul></div>
-<div><h3>Not coffee</h3><ul>
-<li><span>Pot of tea<small>Black, green or peppermint</small></span><span>S$6.00</span></li>
-<li><span>Hot chocolate</span><span>S$6.50</span></li>
-<li><span>Yuzu soda</span><span>S$6.50</span></li></ul></div>
-<div><h3>Food</h3><ul>
-<li><span>Kaya butter toast</span><span>S$5.50</span></li>
-<li><span>Mushrooms on sourdough</span><span>S$13.00</span></li>
-<li><span>Banana bread<small>Toasted, with salted butter</small></span><span>S$6.00</span></li></ul></div>
-</div></section>
-<section id="visit" class="wrap"><h2>Visit</h2><div class="cols">
-<div><h3>Hours</h3><ul>
-<li><span>Tuesday to Friday</span><span>8am – 5pm</span></li>
-<li><span>Saturday and Sunday</span><span>9am – 6pm</span></li>
-<li><span>Monday</span><span>Closed</span></li></ul></div>
-<div><h3>Find us</h3><ul>
-<li><span>12 Example Lane, #01-00<small>Singapore 000000</small></span></li>
-<li><span>hello@example.com</span></li>
-<li><span>Walk in. No booking needed.</span></li></ul></div>
-</div></section>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top">Fig &amp; Fern</a>
+    <a class="nav-link" href="#menu">Menu</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <svg class="leaf leaf-l" viewBox="0 0 80 120" width="80" height="120" aria-hidden="true" focusable="false">
+      <path d="M40 116V30M40 100C20 92 12 72 14 50c22 6 28 26 26 50zM40 80C58 74 68 56 64 36c-20 6-26 24-24 44zM40 52C28 46 24 32 28 16c14 6 14 22 12 36z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <svg class="leaf leaf-r" viewBox="0 0 80 120" width="80" height="120" aria-hidden="true" focusable="false">
+      <path d="M40 116V30M40 100C20 92 12 72 14 50c22 6 28 26 26 50zM40 80C58 74 68 56 64 36c-20 6-26 24-24 44zM40 52C28 46 24 32 28 16c14 6 14 22 12 36z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <p class="eyebrow">Plants, coffee and a slow morning</p>
+    <h1>Fig &amp; Fern</h1>
+    <p class="lead">A bright, leafy cafe where the coffee is good, the bakes are fresh and nobody minds if you stay for a second cup.</p>
+    <a class="btn" href="#menu">See the menu</a>
+  </section>
+
+  <section class="strip" aria-labelledby="hours-h">
+    <div class="wrap strip-in">
+      <h2 id="hours-h" class="strip-title">Opening hours</h2>
+      <dl class="strip-hours">
+        <div><dt>Monday to Friday</dt><dd>7:30 am – 2:30 pm</dd></div>
+        <div><dt>Saturday and Sunday</dt><dd>9:00 am – 3:00 pm</dd></div>
+      </dl>
+      <p class="early"><span class="pill">Early bird</span> Filter coffee and buttered toast for $5, weekdays 7:30 to 9:30 am. <span class="sample">(Sample offer and hours)</span></p>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <h2 class="section-title">The menu</h2>
+      <p class="intro">Seasonal, simple and mostly made in our own kitchen. <span class="sample">(Sample menu and prices)</span></p>
+      <div class="grid">
+        <article class="card">
+          <h3>Coffee and tea</h3>
+          <p class="card-note">Made with beans from a small local roaster.</p>
+          <ul>
+            <li><span>Flat white</span><span>$4.50</span></li>
+            <li><span>Iced latte</span><span>$5.00</span></li>
+            <li><span>Matcha latte</span><span>$5.20</span></li>
+            <li><span>Loose-leaf tea pot</span><span>$4.00</span></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Fresh bakes</h3>
+          <p class="card-note">Baked each morning with seasonal fruit.</p>
+          <ul>
+            <li><span>Fig and almond tart</span><span>$5.00</span></li>
+            <li><span>Lemon drizzle slice</span><span>$3.80</span></li>
+            <li><span>Seeded sourdough toast</span><span>$4.20</span></li>
+            <li><span>Pistachio morning bun</span><span>$4.50</span></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Plates</h3>
+          <p class="card-note">Hearty, green and good before lunch.</p>
+          <ul>
+            <li><span>Avocado and lime toast</span><span>$9.50</span></li>
+            <li><span>Shakshuka with bread</span><span>$10.50</span></li>
+            <li><span>Granola and yoghurt</span><span>$7.50</span></li>
+            <li><span>Garden salad bowl</span><span>$9.00</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="wrap" style="padding-top:48px;padding-bottom:32px"><small>The Kopi Cat Café · sample content</small></footer>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="foot-name">Fig &amp; Fern</p>
+      <address>[Street address]<br>[Town, Postcode]</address>
+    </div>
+    <div>
+      <p class="foot-h">Hours</p>
+      <p>Mon–Fri 7:30 am – 2:30 pm<br>Sat–Sun 9:00 am – 3:00 pm</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
